@@ -21,4 +21,4 @@ operations and adversary emulation.
 
 The Community edition is free and open source (Apache 2.0) for up to 25 hosts.
 
-*First release coming soon.*
+**[Download Driftkey v0.1.0](https://github.com/BenedettoLabs/driftkey/releases/latest)** for macOS and Linux.
